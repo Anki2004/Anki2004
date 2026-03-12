@@ -1,5 +1,5 @@
 # About Me:
-Currently studying and understanding Kalman Filter<br>looking to collaborate in Machine learning projects<br>
+Currently studying and understanding Agentic AI<br>looking to collaborate in Machine learning projects<br>
 
 
 ## Socials:
