@@ -1,5 +1,5 @@
 # About Me:
-I build faster than I explain. I learn faster that I build :)<br>
+I build faster than I explain. I learn faster that I build :)<br><br> learning Go </br>
 
 
 ## Socials:
