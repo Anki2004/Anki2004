@@ -1,5 +1,5 @@
 # About Me:
-Currently studying and understanding Agentic AI<br>looking to collaborate in Machine learning projects<br>
+I build faster than I explain. I learn faster that I build :)<br>
 
 
 ## Socials:
